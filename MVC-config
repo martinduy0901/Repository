@@ -5,7 +5,7 @@ spring.application.name=chill-coffee
 server.port=8386
 
 # Cấu hình kết nối tới Data Source SQL Server ==========
-spring.datasource.url=jdbc:mysql://localhost:3306/ExampleDB?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=truespring.datasource.username=root
+spring.datasource.url=jdbc:mysql://localhost:3306/ExampleDB?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
 spring.datasource.username=root
 spring.datasource.password=123456
 spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
