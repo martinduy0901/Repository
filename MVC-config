@@ -6,8 +6,8 @@ server.port=8386
 
 # Cấu hình kết nối tới Data Source SQL Server ==========
 spring.datasource.url=jdbc:mysql://localhost:3306;databaseName=ExampleDB;encrypt=true;trustServerCertificate=true
-spring.datasource.username=sa
-spring.datasource.password=sa123456
+spring.datasource.username=root
+spring.datasource.password=123456
 spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
 
 # Cấu hình JPA/Hibernate  ==========
